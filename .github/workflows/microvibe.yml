@@ -10,7 +10,7 @@ on:
 
 jobs:
   build:
-    runs-on: macos-15-intel    # AU + VST3 + Standalone, universal binary (Intel + Apple Silicon); arm64 runners unavailable
+    runs-on: macos-15    # universal binary (x86_64 + arm64, impostato in CMakeLists)
     defaults:
       run:
         working-directory: .
